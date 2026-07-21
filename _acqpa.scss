@@ -1,6 +1,17 @@
 :root{
 	--bs-gutter-x: #{$spacing};
 }
+
+html[data-color-scheme="dark"] .color-scheme--light,
+.color-scheme--dark {
+  display: none;
+}
+
+html[data-color-scheme="dark"] .color-scheme--dark,
+.color-scheme--light {
+   display: initial;
+}
+
 // Override ModalFW
 .modalFW--headerSticky .modalFW__header{
 	z-index:1;
